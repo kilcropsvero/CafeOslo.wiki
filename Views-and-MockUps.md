@@ -1,1 +1,1 @@
-![mockup CafeOslo](https://www.dropbox.com/s/wcb3y4yxbov4814/mockup2.jpg?dl=0)
+![](https://previews.dropbox.com/p/thumb/AAh13Ns7v1KqLAZgc1U-PtXo3_i5dOo2PUTVubzhQ7Lrb_GnHhyLs4fqKYChDk2Ej14kYu4_zqLdBmm2p6XjNukK6LEhgEKabiHoz-v5HpXHHh5WoA6hsCtY3g1fVsDWlSdVaOuHgbkIJkpTuFGY9kN9tT3uhGr3cyIo2yhtb3sT3gX8euMIFymjtJbfP0isW3UQbj6ny0ZLlZb2aFdKuCtT5rRJowQqJlChFn-tFfQhzKFSDRO1iFYxS9PMMJLHJQXu3qjr0QHEU5Yvc_fxdOT4sFp6fcm505NMQnzpdRkji8HR-PF55YKPsHAgvQJENOkqJtXcfhemDdAIS6zlWC3KYrpi_seeEmp5ycfJyWlDSA/p.jpeg?fv_content=true&size_mode=5)
